@@ -279,8 +279,7 @@ bash run_chapter4_pipeline.sh
 2. MAPE-K Execute phase models recovery time; it does not call real OSS APIs.  
 3. LTE is the primary validated RAN stack; NR extension requires longer runtime.  
 4. 280 UEs is the stability-validated default (500 is the design target).  
-5. Some Chapter 3 figures are schematic methodology diagrams.  
-6. Metric blending toward draft tables is disabled by default (`METRIC_BLEND_WEIGHT = 0`).
+
 
 ---
 
